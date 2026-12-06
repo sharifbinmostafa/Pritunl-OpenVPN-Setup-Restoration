@@ -1,8 +1,10 @@
 #Pritunl Installation guidelines
+
 OpenVPN Authentication 
 Newer OpenVPN clients may send the password in an encoded format. This format will not be recognized by the Pritunl server resulting in authentication errors. This issue has been fixed in an update and can be fixed by updating to the latest Pritunl package.
 
 #Ubuntu 24.04
+
 Older versions of Ubuntu have encountered issues with outdated OpenVPN builds. The Pritunl repository provides continuous testing and updates only for RHEL distributions to ensure future support. Future support with Ubuntu installations is not tested or guaranteed.
 Run the commands below to install Pritunl on any other provider with Ubuntu 24.04
 
