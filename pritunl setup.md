@@ -177,6 +177,7 @@ sudo rm -f /run/mongod.pid
 **Then:**
 ```
 sudo systemctl restart mongod
+```
 **Show the full startup error**
 ```
 sudo -u mongodb mongod --config /etc/mongod.conf
