@@ -18,6 +18,12 @@ pritunl/
 
 **MongoDB dump folder**
 ```
+root@pritunl:~# cd /home/sharif/
+root@pritunl:/home/sharif# ll
+-rw-r--r-- 1 root   root   3212640 Dec  6 11:43 pritunl-2026-12-05.tar.gz
+root@pritunl:/home/sharif# tar -xzvf pritunl-2026-12-05.tar.gz
+```
+```
 /home/sharif/dump-2026-12-05/
 /home/sharif/dump-2026-12-05/pritunl/
 ls -lah /home/sharif/dump-2026-12-05/pritunl/
