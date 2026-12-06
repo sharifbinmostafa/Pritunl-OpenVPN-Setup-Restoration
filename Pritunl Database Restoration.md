@@ -85,5 +85,8 @@ sudo pritunl default-password
 ```
 https://<SERVER-IP>:443
 ```
+<img width="1067" height="928" alt="image" src="https://github.com/user-attachments/assets/164a30c8-bcae-428e-b42b-d63a25bebb39" />
+<img width="1095" height="769" alt="image" src="https://github.com/user-attachments/assets/e47d2dfb-1f7e-4382-b92b-dc944df6a4c0" />
+
 
 XXX…………………………..End…………………………XXX
