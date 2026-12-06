@@ -190,7 +190,6 @@ sudo -u mongodb mongod --config /etc/mongod.conf
 ```
 sudo rm -f /tmp/mongodb-27017.sock
 ```
-```
 **MongoDB started successfully.**
 **Now check Pritunl**
 ```
@@ -275,6 +274,6 @@ sudo systemctl status pritunl
 ```
 Active: active (running)
 ```
-// **Use Pritunl credentials and Access it**
+## Use Pritunl credentials and Access it.
 
 XXX…………………………..End…………………………XXX
