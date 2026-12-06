@@ -68,7 +68,7 @@ sudo systemctl status mongod
 sudo systemctl status pritunl
 ```
 **Verify database restored**
-``
+```
 use pritunl
 show collections
 ```
