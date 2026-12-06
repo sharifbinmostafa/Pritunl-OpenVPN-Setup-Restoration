@@ -72,7 +72,6 @@ sudo systemctl status pritunl
 use pritunl
 show collections
 ```
-```
 **Run through default administrator credentials:**
 **If the setup page asks for the setup key**
 ```
